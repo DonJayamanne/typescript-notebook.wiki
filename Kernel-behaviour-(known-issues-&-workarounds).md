@@ -5,6 +5,10 @@
 * Value of the last `promise` expression displayed
 * Debugging & Source Maps
 * Unable to interrupt and retain kernel state
+* Imports converted into commonjs `require` statements
+* TypeScript 4.3.5
+* TypeScript compiler settings
+* No Compiler warnings
 
 # All top level variables are converted to `var`
 
@@ -90,3 +94,27 @@ for (var i = 0; i < 1000000; i++){
 Hitting the stop button will not stop execution. The only way completely stop execution is to re-start the kernel using the toolbar icon.
 At this stage the `Stop` button on the cell does nothing, perhaps in the future it can be updated to just restart the kernel with a message.
 This is due to a limitation in the node runtime.
+
+# Imports converted into commonjs `require` statements
+
+If a cell contains an unused import, the typescript compiler will not generate code for these imports.
+Assume we have a cells as follows:
+```tyepscript
+import * as fs from 'fs';
+```
+
+The typescript compiler is used to compile each cell individually, hence even if `fs` variable is used subsequently, when using the typescript compiler, the import statement is not generated (unfortunately there's no way to preserve this in tsc).
+The solution is for the extension to identify all imports and generate the commonjs compliant require statement and inject them at the top of the code that will be executed.
+
+
+# TypeScript 4.3.5
+
+The goal is to ship the latest version of TyepScript with every release of this extension.
+
+# TypeScript compiler settings
+
+At this stage all TypeScript compiler settings are hardcoded. The plan is to support user defined tsconfig files.
+
+# No Compiler warnings
+
+The compiler in the extension will not display any warnings or errors encountered during the compilation. I.e if there's invalid code in the cell, these errors will not prevent the cell from being executed. The expectation is the user will see rely on standard features of VS Code to look for errors in their JavaScript/TypeScript.
