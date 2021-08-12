@@ -1,4 +1,3 @@
-# How
 * Node REPL is used to run code
 * Result of the nodejs `REPL` is the output in the cell.
 * acorn is used to convert all `const` `let` into `var`
