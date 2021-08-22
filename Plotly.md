@@ -7,7 +7,7 @@ See here (https://plotly.com/javascript/) for more information about [Plotly](ht
 
 
 * [Features](https://github.com/DonJayamanne/typescript-notebook/wiki/Plotly#features)
-* [node.js](https://github.com/DonJayamanne/typescript-notebook/wiki/Plotly#node.js)
+* [node.js](https://github.com/DonJayamanne/typescript-notebook/wiki/Plotly#nodejs)
 * [Notes](https://github.com/DonJayamanne/typescript-notebook/wiki/Plotly#notes)
 * [Samples](https://github.com/DonJayamanne/typescript-notebook/wiki/Plotly#samples)
 * [API](https://github.com/DonJayamanne/typescript-notebook/wiki/Plotly#api)
