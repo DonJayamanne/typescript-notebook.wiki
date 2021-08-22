@@ -1,5 +1,4 @@
-<img align="right" width="509" alt="Plotly" src="https://user-images.githubusercontent.com/1948812/130344847-d9e99151-db24-4ed6-bd50-c4e1888d8eb2.png">
-
+<img align="right" width="507" alt="Plotly" src="https://user-images.githubusercontent.com/1948812/130344906-504c25d8-9620-46df-9a70-a18f9ea78c4b.png">
 
 See here (https://plotly.com/javascript/) for more information about [Plotly](https://plotly.com/javascript/)
 
@@ -10,10 +9,21 @@ See here (https://plotly.com/javascript/) for more information about [Plotly](ht
 * [Samples](https://github.com/DonJayamanne/typescript-notebook/wiki/Plotly#samples)
 
 
+    
+     
+                      
+                     
+                    
+<br>
+<br>
+<br>
+<br>
+
 # Features
 * Render plots (from within node.js)
 * Generate a base64 encoded string of the image
 * Save to file without rendering
+
 
 # node.js
 * You can try plotly from within a node.js environment and get the exact same output you'd get when using Plotly in a browser.
