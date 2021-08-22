@@ -1,9 +1,9 @@
 [TensorFlow.js](https://www.tensorflow.org/js/demos) is a JavaScript Library for training and deploying machine learning models in the browser and in Node.js.
 
 
-* [Features](https://github.com/DonJayamanne/typescript-notebook/wiki/Plotly#features)
-* [Notes](https://github.com/DonJayamanne/typescript-notebook/wiki/Plotly#notes)
-* [Samples](https://github.com/DonJayamanne/typescript-notebook/wiki/Plotly#samples)
+* [Features](https://github.com/DonJayamanne/typescript-notebook/wiki/Tensorflow.js#features)
+* [Notes](https://github.com/DonJayamanne/typescript-notebook/wiki/Tensorflow.js#notes)
+* [Samples](https://github.com/DonJayamanne/typescript-notebook/wiki/Tensorflow.js#samples)
 
 # Features
 * Render plots/tables using the [tfjs-vis](https://www.npmjs.com/package/@tensorflow/tfjs-vis) API (from within node.js)
