@@ -1,11 +1,11 @@
 
 See here (https://plotly.com/javascript/) for more information about [Plotly](https://plotly.com/javascript/)
 
-* Features
-* node.js
-* Notes
-* API
-* Samples
+* [Features](https://github.com/DonJayamanne/typescript-notebook/wiki/Plotly#features)
+* [node.js](https://github.com/DonJayamanne/typescript-notebook/wiki/Plotly#node.js)
+* [Notes](https://github.com/DonJayamanne/typescript-notebook/wiki/Plotly#notes)
+* [API](https://github.com/DonJayamanne/typescript-notebook/wiki/Plotly#api)
+* [Samples](https://github.com/DonJayamanne/typescript-notebook/wiki/Plotly#samples)
 
 
 # Features
