@@ -9,8 +9,8 @@ See here (https://plotly.com/javascript/) for more information about [Plotly](ht
 * [Features](https://github.com/DonJayamanne/typescript-notebook/wiki/Plotly#features)
 * [node.js](https://github.com/DonJayamanne/typescript-notebook/wiki/Plotly#node.js)
 * [Notes](https://github.com/DonJayamanne/typescript-notebook/wiki/Plotly#notes)
-* [API](https://github.com/DonJayamanne/typescript-notebook/wiki/Plotly#api)
 * [Samples](https://github.com/DonJayamanne/typescript-notebook/wiki/Plotly#samples)
+* [API](https://github.com/DonJayamanne/typescript-notebook/wiki/Plotly#api)
 
 
     
@@ -41,47 +41,6 @@ import { Plotly } from 'node-kernel';
 ## Notes:
 * installation of the package `node-kernel` is only recommended if you need code completion for Plotly.
 * This package is build into the notebook kernel (hence does not need to be installed)
-
-## API:
-```javascript
-/**
- * Renders a plotly plot.
- * See detailed documentation here https://plotly.com/javascript/plotlyjs-function-reference/#plotlynewplot
- */
-export function newPlot(
-    root: plotly.Root,
-    data: plotly.Data[],
-    layout?: Partial<plotly.Layout>,
-    config?: Partial<plotly.Config>
-): Promise<void>;
-/**
- * Returns a base64 encoded string representation of the generated plot.
- * @param {plotly.Data[]} data See detailed documentation here https://plotly.com/javascript/plotlyjs-function-reference/#plotlynewplot
- * @param {plotly.Layout} layout See detailed documentation here https://plotly.com/javascript/plotlyjs-function-reference/#plotlynewplot
- * @param {('png' | 'svg' | 'jpeg')} [format] Defaults to 'png' if not specified.
- */
-export function toBase64(
-    data: plotly.Data[],
-    layout: plotly.Layout,
-    format?: 'png' | 'svg' | 'jpeg'
-): Promise<string>;
-/**
- * Saves the generated plot into a file.
- * Return the path to the file name (if a file path is not provided a temporary image file is created and returned).
- * @param {plotly.Data[]} data See detailed documentation here https://plotly.com/javascript/plotlyjs-function-reference/#plotlynewplot
- * @param {plotly.Layout} layout See detailed documentation here https://plotly.com/javascript/plotlyjs-function-reference/#plotlynewplot
- * @param {('png' | 'svg' | 'jpeg')} [format] Defaults to 'png' if not specified.
- * @param {string} [file] Destination file path for the image to be downloaded.
- * If not specified, the image is downloaded into a temporary file and that path is returned.
- * @return {*}  {Promise<string>}
- */
-export function toFile(
-    data: plotly.Data[],
-    layout: plotly.Layout,
-    format?: 'png' | 'svg' | 'jpeg',
-    file?: string
-): Promise<string>;
-```
 
 ## Samples
 
@@ -141,3 +100,44 @@ const outputFileName = Plotly.toFile(data, layout);
 console.log(outputFileName);
 ```
 
+
+## API:
+```javascript
+/**
+ * Renders a plotly plot.
+ * See detailed documentation here https://plotly.com/javascript/plotlyjs-function-reference/#plotlynewplot
+ */
+export function newPlot(
+    root: plotly.Root,
+    data: plotly.Data[],
+    layout?: Partial<plotly.Layout>,
+    config?: Partial<plotly.Config>
+): Promise<void>;
+/**
+ * Returns a base64 encoded string representation of the generated plot.
+ * @param {plotly.Data[]} data See detailed documentation here https://plotly.com/javascript/plotlyjs-function-reference/#plotlynewplot
+ * @param {plotly.Layout} layout See detailed documentation here https://plotly.com/javascript/plotlyjs-function-reference/#plotlynewplot
+ * @param {('png' | 'svg' | 'jpeg')} [format] Defaults to 'png' if not specified.
+ */
+export function toBase64(
+    data: plotly.Data[],
+    layout: plotly.Layout,
+    format?: 'png' | 'svg' | 'jpeg'
+): Promise<string>;
+/**
+ * Saves the generated plot into a file.
+ * Return the path to the file name (if a file path is not provided a temporary image file is created and returned).
+ * @param {plotly.Data[]} data See detailed documentation here https://plotly.com/javascript/plotlyjs-function-reference/#plotlynewplot
+ * @param {plotly.Layout} layout See detailed documentation here https://plotly.com/javascript/plotlyjs-function-reference/#plotlynewplot
+ * @param {('png' | 'svg' | 'jpeg')} [format] Defaults to 'png' if not specified.
+ * @param {string} [file] Destination file path for the image to be downloaded.
+ * If not specified, the image is downloaded into a temporary file and that path is returned.
+ * @return {*}  {Promise<string>}
+ */
+export function toFile(
+    data: plotly.Data[],
+    layout: plotly.Layout,
+    format?: 'png' | 'svg' | 'jpeg',
+    file?: string
+): Promise<string>;
+```
