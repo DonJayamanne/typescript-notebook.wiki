@@ -1,3 +1,4 @@
+<img align="right" width="548" alt="Plotly" src="https://user-images.githubusercontent.com/1948812/130344752-8c8432c1-17b9-4ad7-a147-0190443941bb.png">
 
 See here (https://plotly.com/javascript/) for more information about [Plotly](https://plotly.com/javascript/)
 
