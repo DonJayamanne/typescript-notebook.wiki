@@ -1,5 +1,5 @@
-Danfo.js is an open-source, JavaScript library providing high-performance, intuitive, and easy-to-use data structures for manipulating and processing structured data.  
-Danfo.js is heavily inspired by the Pandas library and provides a similar interface and API. This means users familiar with the Pandas API can easily use Danfo.js. 
+[Danfo.js](https://danfo.jsdata.org/) is an open-source, JavaScript library providing high-performance, intuitive, and easy-to-use data structures for manipulating and processing structured data.  
+[Danfo.js](https://danfo.jsdata.org/) is heavily inspired by the [Pandas](https://pandas.pydata.org/pandas-docs/stable/index.html) library and provides a similar interface and API. This means users familiar with the [Pandas](https://pandas.pydata.org/pandas-docs/stable/index.html) API can easily use [Danfo.js](https://danfo.jsdata.org/). 
 
 
 * [Features](https://github.com/DonJayamanne/typescript-notebook/wiki/Danfo.js#features)
