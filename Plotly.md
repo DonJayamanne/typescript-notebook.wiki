@@ -12,7 +12,6 @@ See here (https://plotly.com/javascript/) for more information about [Plotly](ht
 * [Samples](https://github.com/DonJayamanne/typescript-notebook/wiki/Plotly#samples)
 * [API](https://github.com/DonJayamanne/typescript-notebook/wiki/Plotly#api)
 
-
     
      
                       
@@ -24,9 +23,9 @@ See here (https://plotly.com/javascript/) for more information about [Plotly](ht
 <br>
 
 # Features
-* Render plots (from within node.js)
-* Generate a base64 encoded string of the image
-* Save to file without rendering
+* Render plots using the API `Plotly.newPlot` (from within node.js)
+* Save to file without rendering, using the API `Plotly.toBase64`
+* Generate a base64 encoded string of the image, using the API `Plotly.toBase64`
 
 
 # node.js
@@ -61,7 +60,25 @@ var layout = {
 Plotly.newPlot('myDiv', data, layout);
 ```
 
-#### 2. Generating a base64 string of the image
+#### 2. Generating a plot to a file
+```javascript
+const { Plotly } = require('node-kernel');
+var data = [{
+    values: [19, 26, 55],
+    labels: ['Residential', 'Non-Residential', 'Utility'],
+    type: 'pie'
+}];
+
+var layout = {
+    height: 400,
+    width: 500
+};
+
+const outputFileName = Plotly.toFile(data, layout);
+console.log(outputFileName);
+```
+
+#### 3. Generating a base64 string of the image
 ```javascript
 const { Plotly } = require('node-kernel');
 var data = [{
@@ -80,25 +97,6 @@ console.log(outputBase64);
 ```
 **Note**, the image will be displayed, but you can switch the mime type and view the `base64` version as follows:
 ![seebase64](https://user-images.githubusercontent.com/1948812/130344324-fb62fb6d-0b90-41d4-8351-688fcf3b5e63.gif)
-
-
-#### 3. Generating a plot to a file
-```javascript
-const { Plotly } = require('node-kernel');
-var data = [{
-    values: [19, 26, 55],
-    labels: ['Residential', 'Non-Residential', 'Utility'],
-    type: 'pie'
-}];
-
-var layout = {
-    height: 400,
-    width: 500
-};
-
-const outputFileName = Plotly.toFile(data, layout);
-console.log(outputFileName);
-```
 
 
 ## API:
