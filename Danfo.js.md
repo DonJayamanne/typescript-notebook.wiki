@@ -3,7 +3,7 @@ Danfo.js is heavily inspired by the Pandas library and provides a similar interf
 
 
 * [Features](https://github.com/DonJayamanne/typescript-notebook/wiki/Danfo.js#features)
-* [node.js](https://github.com/DonJayamanne/typescript-notebook/wiki/Danfo.js#node.js)
+* [node.js](https://github.com/DonJayamanne/typescript-notebook/wiki/Danfo.js#nodejs)
 * [Samples](https://github.com/DonJayamanne/typescript-notebook/wiki/Danfo.js#samples)
 
 
