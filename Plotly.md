@@ -1,6 +1,10 @@
 <img align="right" width="507" alt="Plotly" src="https://user-images.githubusercontent.com/1948812/130344906-504c25d8-9620-46df-9a70-a18f9ea78c4b.png">
 
-See here (https://plotly.com/javascript/) for more information about [Plotly](https://plotly.com/javascript/)
+Built on top of d3.js and stack.gl, Plotly.js is a high-level, declarative charting library. plotly.js ships with over 40 chart types, including 3D charts, statistical graphs, and SVG maps.
+plotly.js is free and open source and you can view the source, report issues or contribute on GitHub.
+
+See here (https://plotly.com/javascript/) for more information about [Plotly](https://plotly.com/javascript/)   
+
 
 * [Features](https://github.com/DonJayamanne/typescript-notebook/wiki/Plotly#features)
 * [node.js](https://github.com/DonJayamanne/typescript-notebook/wiki/Plotly#node.js)
