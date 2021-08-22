@@ -1,5 +1,12 @@
 
-https://plotly.com/javascript/
+See here (https://plotly.com/javascript/) for more information about [Plotly](https://plotly.com/javascript/)
+
+* Features
+* node.js
+* Notes
+* API
+* Samples
+
 
 # Features
 * Ability to render plots
