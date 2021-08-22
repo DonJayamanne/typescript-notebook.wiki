@@ -1,13 +1,10 @@
-<img align="right" width="507" alt="Plotly" src="https://user-images.githubusercontent.com/1948812/130344906-504c25d8-9620-46df-9a70-a18f9ea78c4b.png">
-
 Danfo.js is an open-source, JavaScript library providing high-performance, intuitive, and easy-to-use data structures for manipulating and processing structured data.  
 Danfo.js is heavily inspired by the Pandas library and provides a similar interface and API. This means users familiar with the Pandas API can easily use Danfo.js. 
 
 
-* [Features](https://github.com/DonJayamanne/typescript-notebook/wiki/Plotly#features)
-* [node.js](https://github.com/DonJayamanne/typescript-notebook/wiki/Plotly#node.js)
-* [Notes](https://github.com/DonJayamanne/typescript-notebook/wiki/Plotly#notes)
-* [Samples](https://github.com/DonJayamanne/typescript-notebook/wiki/Plotly#samples)
+* [Features](https://github.com/DonJayamanne/typescript-notebook/wiki/Danfo.js#features)
+* [node.js](https://github.com/DonJayamanne/typescript-notebook/wiki/Danfo.js#node.js)
+* [Samples](https://github.com/DonJayamanne/typescript-notebook/wiki/Danfo.js#samples)
 
 
 # Features
