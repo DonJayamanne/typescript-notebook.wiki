@@ -10,9 +10,9 @@ See here (https://plotly.com/javascript/) for more information about [Plotly](ht
 
 
 # Features
-* Ability to render plots (from within node.js)
-* Ability to render plots and get a base64 encoded string of the image  (you no longer need to manually render a plot to get the base64 encoded version)
-* Ability to render plots and save it to a file (you no longer need to manully render a plot to save it).
+* Render plots (from within node.js)
+* Generate a base64 encoded string of the image
+* Save to file without rendering
 
 # node.js
 * You can try plotly from within a node.js environment and get the exact same output you'd get when using Plotly in a browser.
