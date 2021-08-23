@@ -1,14 +1,26 @@
+**Workarounds**
 * All top level variables are converted to `var`
-* `const` & `let` variables are converted to `var`, hence read-write
-* Support for top level awaits
-* Value of the last expression displayed
-* Value of the last `promise` expression displayed
-* Debugging & Source Maps
-* Unable to interrupt and retain kernel state
-* Imports converted into commonjs `require` statements
-* TypeScript 4.3.5
-* TypeScript compiler settings
-* No Compiler warnings
+    * `const` & `let` variables are converted to `var`, hence read-write
+* Use of top-level awaits in the cells will result in the code being altered
+    * Note, this isn't as bad as it sounds, this is precisely what node.js runtime does and this extension utilizes the exact same code
+    * With the exception of maintaining changes to the source maps (to get better error reporting & debugging)
+* Value of the last `promise` expression displayed by awaiting on the promise
+    * Unlike the traditional `node.js console` window, promises are displayed in the console window.
+    * This extension will await on the promise and display the result instead.
+* There's no concept of interrupts (due to a limitation in node.js runtime), instead the node.js process is killed.
+
+**Worthy mentions**
+* Imports are converted into commonjs `require` statements
+* Latest version of typeScript is bundled with the extension
+* ts-node is bundled with the extension
+* TypeScript compiler settings are harcoded
+* TypeScript compiler warnings/errors are not displayed
+
+**Runtime**
+* All code is executed in a separate node process. Each notebook owns its own node process.
+* The node process is spawned with debugging enabled by default (the assumption is there isn't any perf degradation in enabling this).
+* Simple shell commands (such as pwd, ls, cp, etc) are executed in node, and more complex ones are executed in a real shell using node-pty.
+* As we own the runtime execution, we can inject and intercept all modules. Thus when users import modules, we have the ability to alter some imports or inject some code (this is enables the rich integration with danfo.js, plotly and tensorflow.js).
 
 # All top level variables are converted to `var`
 
@@ -107,9 +119,14 @@ The typescript compiler is used to compile each cell individually, hence even if
 The solution is for the extension to identify all imports and generate the commonjs compliant require statement and inject them at the top of the code that will be executed.
 
 
-# TypeScript 4.3.5
+# TypeScript
 
 The goal is to ship the latest version of TyepScript with every release of this extension.
+
+
+# ts-node
+
+ts-node is shipped with the extension and enabled, so as to enable importing typescript modules without the user having to compile typescript into javascript.
 
 # TypeScript compiler settings
 
