@@ -19,9 +19,15 @@
 
 https://github.com/DonJayamanne/typescript-notebook/blob/main/resources/docs/tensorflow/sample.nnb
 
-![Scatter Plot](https://raw.githubusercontent.com/DonJayamanne/typescript-notebook/main/resources/docs/tensorflow/scatterPlot.png)
-![Model Summary](https://raw.githubusercontent.com/DonJayamanne/typescript-notebook/main/resources/docs/tensorflow/modelSummary.png)
-![Scatter Plot2](https://raw.githubusercontent.com/DonJayamanne/typescript-notebook/main/resources/docs/tensorflow/scatterPlot2.png)
+**Scatter plot**  
+<img width="627" alt="Screen Shot 2021-08-24 at 22 06 33" src="https://user-images.githubusercontent.com/1948812/130729890-8aee39c8-af47-4489-a5a4-c57631bb4cde.png">   
+
+**Model Summary**  
+<img width="628" alt="Screen Shot 2021-08-24 at 22 08 42" src="https://user-images.githubusercontent.com/1948812/130730102-154c962c-a926-456f-a6db-1f28e970a816.png">  
+
+**Scatter plot**  
+<img width="533" alt="Screen Shot 2021-08-24 at 22 11 45" src="https://user-images.githubusercontent.com/1948812/130730332-581bfb01-f088-42c6-85b8-69df73f8e4e7.png">
+
 
 #### 2. Train a model in Tensorflow.js and view the [Tensorboard](https://www.tensorflow.org/tensorboard) in VS Code
 1. Train a model and generate data using the sample provided [here](https://js.tensorflow.org/api_node/1.0.2/#node.tensorBoard)
