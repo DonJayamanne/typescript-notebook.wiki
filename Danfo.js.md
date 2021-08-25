@@ -23,7 +23,7 @@ import * as dfd from 'danfojs-node';
 const df = await dfd.read_csv("https://web.stanford.edu/class/archive/cs/cs109/cs109.1166/stuff/titanic.csv");
 df.head().print();
 ```
-![Output](https://raw.githubusercontent.com/DonJayamanne/typescript-notebook/main/resources/docs/danfojs/htmlOutput.png)
+![Output](https://user-images.githubusercontent.com/1948812/130729574-1ae54b20-853b-4b7d-aa1c-de93de5a8460.png)
 
 #### 2. Pretty HTML tables for series
 ```javascript
