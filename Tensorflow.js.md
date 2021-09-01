@@ -4,7 +4,10 @@
 * [Features](https://github.com/DonJayamanne/typescript-notebook/wiki/Tensorflow.js#features)
 * [Notes](https://github.com/DonJayamanne/typescript-notebook/wiki/Tensorflow.js#notes)
 * [Samples](https://github.com/DonJayamanne/typescript-notebook/wiki/Tensorflow.js#samples)
-
+    1. Try the sample notebook and view visualizations in the notebook
+    2. Train a model in Tensorflow.js and view the [Tensorboard](https://www.tensorflow.org/tensorboard) in VS Code
+    3. Train MNIST in Tensorflow.js
+    4. Tensorflow Visualizations using [@tensorflow/tfjs-vis](https://www.npmjs.com/package/@tensorflow/tfjs-vis)
 # Features
 * Render plots/tables using the [tfjs-vis](https://www.npmjs.com/package/@tensorflow/tfjs-vis) API (from within node.js)
 
@@ -14,7 +17,7 @@
 * Please file issues for missing/broken features.
 
 ## Samples
-#### 1. Try the sample notebook and view visualizations in the notebook
+### 1. Try the sample notebook and view visualizations in the notebook
 * Please download this notebook to get started. Notice how the plots and model summary is displayed in the notebook (this is something that currently works only when using Tensorflow.js in the browser).
 
 https://github.com/DonJayamanne/typescript-notebook/blob/main/resources/docs/tensorflow/sample.nnb
@@ -28,8 +31,7 @@ https://github.com/DonJayamanne/typescript-notebook/blob/main/resources/docs/ten
 **Scatter plot**  
 <img width="533" alt="Screen Shot 2021-08-24 at 22 11 45" src="https://user-images.githubusercontent.com/1948812/130730332-581bfb01-f088-42c6-85b8-69df73f8e4e7.png">
 
-
-#### 2. Train a model in Tensorflow.js and view the [Tensorboard](https://www.tensorflow.org/tensorboard) in VS Code
+### 2. Train a model in Tensorflow.js and view the [Tensorboard](https://www.tensorflow.org/tensorboard) in VS Code
 1. Train a model and generate data using the sample provided [here](https://js.tensorflow.org/api_node/1.0.2/#node.tensorBoard)
 2. Create two cell as follows
 ```javascript
@@ -67,3 +69,12 @@ await model.fit(xs, ys, {
 4. Use the command `Python: Launch TensorBoard` to launch the tensorboard
 
 ![Tensorboard](https://raw.githubusercontent.com/DonJayamanne/typescript-notebook/main/resources/docs/tensorflow/tensorboard.png)
+
+
+### 3. Train MNIST in Tensorflow.js
+
+![mnist](https://user-images.githubusercontent.com/1948812/131627777-3044a3b0-11a5-4e9a-ba5c-e5c315047bdb.gif)
+
+### 4. Tensorflow Visualizations using [@tensorflow/tfjs-vis](https://www.npmjs.com/package/@tensorflow/tfjs-vis)
+
+![tfvis](https://user-images.githubusercontent.com/1948812/131628510-05ae28cf-7466-43f0-b0ca-5387ff058b21.gif)
