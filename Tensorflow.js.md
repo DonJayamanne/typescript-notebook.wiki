@@ -4,7 +4,7 @@
 * [Features](https://github.com/DonJayamanne/typescript-notebook/wiki/Tensorflow.js#features)
 * [Notes](https://github.com/DonJayamanne/typescript-notebook/wiki/Tensorflow.js#notes)
 * [Samples](https://github.com/DonJayamanne/typescript-notebook/wiki/Tensorflow.js#samples)
-    1. [Try the sample notebook and view visualizations in the notebook](https://github.com/DonJayamanne/typescript-notebook/wiki/Tensorflow.js#1-try-the-sample-notebook-and-view-visualizations-in-the-notebook)
+    1. [Tensorflow in notebooks with visualizations](https://github.com/DonJayamanne/typescript-notebook/wiki/Tensorflow.js#1-try-the-sample-notebook-and-view-visualizations-in-the-notebook)
     2. [Train a model in Tensorflow.js and view the](https://github.com/DonJayamanne/typescript-notebook/wiki/Tensorflow.js#2-train-a-model-in-tensorflowjs-and-view-the-tensorboard-in-vs-code) [Tensorboard](https://www.tensorflow.org/tensorboard) in VS Code
     3. [Train MNIST in Tensorflow.js](https://github.com/DonJayamanne/typescript-notebook/wiki/Tensorflow.js#3-train-mnist-in-tensorflowjs)
     4. [Tensorflow Visualizations using](https://github.com/DonJayamanne/typescript-notebook/wiki/Tensorflow.js#4-tensorflow-visualizations-using-tensorflowtfjs-vis) [@tensorflow/tfjs-vis](https://www.npmjs.com/package/@tensorflow/tfjs-vis)
@@ -17,10 +17,7 @@
 * Please file issues for missing/broken features.
 
 ## Samples
-### 1. Try the sample notebook and view visualizations in the notebook
-* Please download this notebook to get started. Notice how the plots and model summary is displayed in the notebook (this is something that currently works only when using Tensorflow.js in the browser).
-
-https://github.com/DonJayamanne/typescript-notebook/blob/main/resources/docs/tensorflow/sample.nnb
+### 1. Tensorflow in notebooks with visualizations
 
 **Scatter plot**  
 <img width="627" alt="Screen Shot 2021-08-24 at 22 06 33" src="https://user-images.githubusercontent.com/1948812/130729890-8aee39c8-af47-4489-a5a4-c57631bb4cde.png">   
