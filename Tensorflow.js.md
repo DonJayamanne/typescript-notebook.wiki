@@ -4,7 +4,7 @@
 * [Features](https://github.com/DonJayamanne/typescript-notebook/wiki/Tensorflow.js#features)
 * [Notes](https://github.com/DonJayamanne/typescript-notebook/wiki/Tensorflow.js#notes)
 * [Samples](https://github.com/DonJayamanne/typescript-notebook/wiki/Tensorflow.js#samples)
-    1. [Tensorflow in notebooks with visualizations](https://github.com/DonJayamanne/typescript-notebook/wiki/Tensorflow.js#1-try-the-sample-notebook-and-view-visualizations-in-the-notebook)
+    1. [Tensorflow in notebooks with visualizations](https://github.com/DonJayamanne/typescript-notebook/wiki/Tensorflow.js#1-tensorflow-in-notebooks-with-visualizations)
     2. [Train a model in Tensorflow.js and view the](https://github.com/DonJayamanne/typescript-notebook/wiki/Tensorflow.js#2-train-a-model-in-tensorflowjs-and-view-the-tensorboard-in-vs-code) [Tensorboard](https://www.tensorflow.org/tensorboard) in VS Code
     3. [Train MNIST in Tensorflow.js](https://github.com/DonJayamanne/typescript-notebook/wiki/Tensorflow.js#3-train-mnist-in-tensorflowjs)
     4. [Tensorflow Visualizations using](https://github.com/DonJayamanne/typescript-notebook/wiki/Tensorflow.js#4-tensorflow-visualizations-using-tensorflowtfjs-vis) [@tensorflow/tfjs-vis](https://www.npmjs.com/package/@tensorflow/tfjs-vis)
